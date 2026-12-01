@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090b12">
+  <meta name="description" content="Vice City Garage — coleção particular de veículos de GTA VI.">
+  <title>Vice City Garage — My Collection</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="index.html"><span class="brand-mark">VC</span><span>VICE CITY <b>GARAGE</b></span></a>
+    <nav><a href="#collection">GARAGEM</a><a href="#about">SOBRE</a></nav>
+    <span class="top-tag">PERSONAL COLLECTION <i></i></span>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> THE STREETS ARE YOURS</p>
+        <h1>MY<br><em>COLLECTION.</em></h1>
+        <p class="hero-text">Uma garagem. Diferentes histórias.<br>Uma coleção construída em Vice City.</p>
+        <a class="hero-cta" href="#collection">EXPLORAR GARAGEM <span>↘</span></a>
+      </div>
+      <div class="hero-art">
+        <div class="hero-image"></div>
+        <div class="hero-stamp"><strong>VCG</strong><span>EST. 2026</span></div>
+        <div class="hero-caption">VICE CITY, FLORIDA <span>26°07' N — 80°08' W</span></div>
+      </div>
+      <div class="hero-index">01 <span>/</span> 04</div>
+    </section>
+
+    <section class="stats" aria-label="Resumo da coleção">
+      <div><strong id="total-count">—</strong><span>VEÍCULOS NA LISTA</span></div>
+      <div><strong id="owned-count">—</strong><span>NA GARAGEM</span></div>
+      <div><strong id="category-count">—</strong><span>CATEGORIAS</span></div>
+      <div class="stats-note">BUILT FOR THE<br><b>ROAD AHEAD.</b></div>
+    </section>
+
+    <section class="collection section-wrap" id="collection">
+      <div class="section-heading">
+        <div><p class="eyebrow">02 — THE LINEUP</p><h2>THE <em>GARAGE.</em></h2></div>
+        <p class="section-description">Cada veículo tem uma função.<br>Encontre o seu próximo favorito.</p>
+      </div>
+      <div class="toolbar">
+        <div class="filters" id="filters"><button class="filter active" data-filter="Todos">TODOS</button></div>
+        <label class="search"><span>⌕</span><input id="search" type="search" placeholder="Buscar veículo..." autocomplete="off"></label>
+      </div>
+      <div class="vehicle-grid" id="vehicle-grid" aria-live="polite">
+        <div class="loading">CARREGANDO GARAGEM<span>...</span></div>
+      </div>
+      <p class="empty-state" id="empty-state" hidden>Nenhum veículo encontrado. Tente outro filtro ou termo.</p>
+    </section>
+
+    <section class="about section-wrap" id="about">
+      <div class="about-number">03</div>
+      <div><p class="eyebrow">A PERSONAL ARCHIVE</p><h2>MORE THAN<br><em>JUST CARS.</em></h2></div>
+      <p>Uma coleção pessoal de máquinas, memórias e momentos. Do primeiro veículo às próximas aquisições, este espaço registra a evolução da garagem ao longo da jornada.</p>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#"><span class="brand-mark">VC</span><span>VICE CITY <b>GARAGE</b></span></a><span>UNOFFICIAL FAN PROJECT · NOT AFFILIATED WITH ROCKSTAR GAMES</span><span>© 2026 VCG</span></footer>
+  <script src="js/app.js"></script>
+</body>
+</html>
