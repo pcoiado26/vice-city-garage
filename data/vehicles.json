@@ -9,14 +9,14 @@
     "status": "Adquirido",
     "role": "Carro oficial",
     "description": "O carro do dia a dia de Jason. Inspirado no Skyline do Bryan, é a escolha pessoal que representa sua identidade nas ruas de Vice City.",
-    "story": "Veículo oficial de Jason. A ficha pode ser complementada com a história da aquisição durante a campanha.",
+    "story": "Veículo oficial de Jason. Roubado de uma garagem em Starfish Island e remodelado com inspiração no Skyline do Bryan.",
     "specs": {
-      "Velocidade": "A definir",
-      "Aceleração": "A definir",
-      "Dirigibilidade": "A definir",
-      "Resistência": "A definir"
+      "Velocidade": "7.6",
+      "Aceleração": "8.3",
+      "Dirigibilidade": "5.0",
+      "Resistência": "3.0"
     },
-    "modifications": [],
+    "modifications": ["Nitro equipado"],
     "images": [
       "assets/vehicles/elegy-1990.svg"
     ],
