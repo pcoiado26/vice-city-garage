@@ -88,7 +88,7 @@
       "Dirigibilidade": "7.7",
       "Resistência": "4.0"
     },
-    "modifications": [Nitro equipado],
+    "modifications": ["Nitro equipado"],
     "images": [
       "assets/vehicles/manchez.svg"
     ],
@@ -118,7 +118,7 @@
     "featured": false
   },
   {
-    "id": "elegy-1990 Yago",
+    "id": "elegy-1990-yago",
     "name": "Elegy 1990 do Yago",
     "brand": "Annis",
     "reference": "Nissan Skyline R32",
