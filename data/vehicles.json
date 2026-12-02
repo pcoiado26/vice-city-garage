@@ -75,20 +75,20 @@
     "id": "manchez",
     "name": "Manchez",
     "brand": "Maibatsu",
-    "reference": "Moto off-road",
-    "owner": "Compartilhada",
+    "reference": "KTM 500 EXC-F",
+    "owner": "Jason",
     "category": "Motocicletas",
     "status": "Adquirido",
     "role": "Off-road",
-    "description": "Motocicleta dedicada a trilhas, terrenos difíceis e exploração fora do asfalto.",
-    "story": "A escolha versátil para explorar os arredores de Vice City.",
+    "description": "Motocicleta dedicada a trilhas, corridas off-road, terrenos difíceis e exploração fora do asfalto.",
+    "story": "Adquirida em Port Gellhorn, multi-campeã das corridas do Clube da Lama.",
     "specs": {
-      "Velocidade": "A definir",
-      "Aceleração": "A definir",
-      "Dirigibilidade": "Off-road",
-      "Resistência": "A definir"
+      "Velocidade": "5.2",
+      "Aceleração": "7.8",
+      "Dirigibilidade": "7.7",
+      "Resistência": "4.0"
     },
-    "modifications": [],
+    "modifications": [Nitro equipado],
     "images": [
       "assets/vehicles/manchez.svg"
     ],
@@ -116,6 +116,29 @@
       "assets/vehicles/moto-urbana.svg"
     ],
     "featured": false
+  },
+  {
+    "id": "elegy-1990 Yago",
+    "name": "Elegy 1990 do Yago",
+    "brand": "Annis",
+    "reference": "Nissan Skyline R32",
+    "owner": "Jason",
+    "category": "Histórico",
+    "status": "Adquirido",
+    "role": "Carro histórico",
+    "description": "Antigo carro de Yago, personalizado por ele e preservado na garagem exatamente como estava quando ele partiu.",
+    "story": "Foi nesse Elegy que Jason ensinou Yago a dirigir. Personalizado por ele, escolhendo cada detalhe. Após sua morte, o veículo permaneceu exatamente como ele deixou. RIP Yago",
+    "specs": {
+      "Velocidade": "7.4",
+      "Aceleração": "8.4",
+      "Dirigibilidade": "6.7",
+      "Resistência": "3.0"
+    },
+    "modifications": ["Nitro equipado"],
+    "images": [
+      "assets/vehicles/elegy-1990.svg"
+    ],
+    "featured": true
   },
   {
     "id": "esportivo-classico",
