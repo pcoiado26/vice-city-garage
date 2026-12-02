@@ -23,7 +23,7 @@
     "featured": true
   },
   {
-    "id": "growler-rosa",
+    "id": "growler",
     "name": "Growler",
     "brand": "Pfister",
     "reference": "Porsche 718 Cayman",
@@ -31,17 +31,17 @@
     "category": "Oficiais",
     "status": "Adquirido",
     "role": "Carro oficial",
-    "description": "O carro rosa de Lucia, inspirado no veículo da Vanessa. Um esportivo de personalidade para o uso cotidiano.",
-    "story": "Veículo oficial de Lucia. Registre aqui futuras personalizações e momentos marcantes.",
+    "description": "O carro rosa de Lucia, adquirido em uma garagem deixada pela Vanessa. Um esportivo de personalidade para o uso cotidiano.",
+    "story": "Veículo oficial de Lucia. Com toques de personalidade e luxo das ruas de Vice City",
     "specs": {
       "Velocidade": "A definir",
       "Aceleração": "A definir",
       "Dirigibilidade": "A definir",
       "Resistência": "A definir"
     },
-    "modifications": [],
+    "modifications": ["Nitro equipado"],
     "images": [
-      "assets/vehicles/growler-rosa.svg"
+      "assets/vehicles/growler.jpg"
     ],
     "featured": true
   },
@@ -90,7 +90,7 @@
     },
     "modifications": ["Nitro equipado"],
     "images": [
-      "assets/vehicles/manchez.svg"
+      "assets/vehicles/manchez.jpg"
     ],
     "featured": false
   },
@@ -136,7 +136,7 @@
     },
     "modifications": ["Nitro equipado"],
     "images": [
-      "assets/vehicles/elegy-1990.svg"
+      "assets/vehicles/elegy-1990-yago.jpg"
     ],
     "featured": true
   },
