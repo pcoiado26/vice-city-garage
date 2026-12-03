@@ -62,8 +62,7 @@
       "Dirigibilidade": "5.1",
       "Resistência": "3.0"
     },
-    "modifications": ["Supercompressor"
-    ],
+    "modifications": ["Supercompressor"],
     "images": [
       "assets/vehicles/dominator.jpg"
     ],
@@ -134,7 +133,7 @@
     },
     "modifications": ["Pintura teia de aranha"],
     "images": [
-      "assets/vehicles/Coquete.jpg"
+      "assets/vehicles/coquete.jpg"
     ],
     "featured": true
   }
