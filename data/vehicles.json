@@ -55,14 +55,14 @@
     "status": "Adquirido",
     "role": "Potente/Muscle Car",
     "description": "Muscle car americano preparado para potência e velocidade. Com supercompressor e visual agressivo, é o carro de força da garagem.",
-    "story": Encontrado no La Cascara Motel, em Port Gellhorn, durante uma operação contra a gangue Kolt & Associates. Roubado pelo Jason e ocupa o lugar de carro potente da garagem.",
+    "story": "Encontrado no La Cascara Motel, em Port Gellhorn, durante uma operação contra a gangue Kolt & Associates. Roubado pelo Jason e ocupa o lugar de carro potente da garagem.",
     "specs": {
       "Velocidade": "6.6",
       "Aceleração": "7.2",
       "Dirigibilidade": "5.1",
       "Resistência": "3.0"
     },
-    "modifications": [
+    "modifications": ["Supercompressor
     ],
     "images": [
       "assets/vehicles/dominator.jpg"
