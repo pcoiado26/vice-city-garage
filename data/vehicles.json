@@ -34,10 +34,10 @@
     "description": "O carro rosa de Lucia, adquirido em uma garagem deixada pela Vanessa. Um esportivo de personalidade para o uso cotidiano.",
     "story": "Veículo oficial de Lucia. Com toques de personalidade e luxo das ruas de Vice City",
     "specs": {
-      "Velocidade": "A definir",
-      "Aceleração": "A definir",
-      "Dirigibilidade": "A definir",
-      "Resistência": "A definir"
+      "Velocidade": "7.1",
+      "Aceleração": "8.6",
+      "Dirigibilidade": "7.0",
+      "Resistência": "3.0"
     },
     "modifications": ["Nitro equipado"],
     "images": [
@@ -46,28 +46,26 @@
     "featured": true
   },
   {
-    "id": "toros-blindada",
-    "name": "Toros",
-    "brand": "Pegassi",
-    "reference": "SUV de alto desempenho",
-    "owner": "Compartilhado",
-    "category": "Operações",
+    "id": "dominator",
+    "name": "Dominator",
+    "brand": "Vapid",
+    "reference": "Ford Mustang GT 2005",
+    "owner": "Jason",
+    "category": "Potente",
     "status": "Adquirido",
-    "role": "Carro de roubo / operações",
-    "description": "SUV preto blindado, pensado para operações, fugas e situações em que robustez e proteção são prioridades.",
-    "story": "Configuração planejada: pintura preta e blindagem.",
+    "role": "Potente/Muscle Car",
+    "description": "Muscle car americano preparado para potência e velocidade. Com supercompressor e visual agressivo, é o carro de força da garagem.",
+    "story": Encontrado no La Cascara Motel, em Port Gellhorn, durante uma operação contra a gangue Kolt & Associates. Roubado pelo Jason e ocupa o lugar de carro potente da garagem.",
     "specs": {
-      "Velocidade": "A definir",
-      "Aceleração": "A definir",
-      "Dirigibilidade": "A definir",
-      "Resistência": "Blindada"
+      "Velocidade": "6.6",
+      "Aceleração": "7.2",
+      "Dirigibilidade": "5.1",
+      "Resistência": "3.0"
     },
     "modifications": [
-      "Pintura preta",
-      "Blindagem"
     ],
     "images": [
-      "assets/vehicles/toros-blindada.svg"
+      "assets/vehicles/dominator.jpg"
     ],
     "featured": true
   },
