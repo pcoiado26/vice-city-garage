@@ -93,29 +93,6 @@
     "featured": false
   },
   {
-    "id": "moto-urbana",
-    "name": "Moto urbana rápida",
-    "brand": "A definir",
-    "reference": "Esportiva estilo Ducati",
-    "owner": "Compartilhada",
-    "category": "Motocicletas",
-    "status": "Desejado",
-    "role": "Mobilidade urbana",
-    "description": "Vaga reservada para uma moto rápida, ágil e adequada para circular pela cidade.",
-    "story": "Modelo ainda em aberto.",
-    "specs": {
-      "Velocidade": "Prioridade alta",
-      "Aceleração": "A definir",
-      "Dirigibilidade": "Agilidade urbana",
-      "Resistência": "A definir"
-    },
-    "modifications": [],
-    "images": [
-      "assets/vehicles/moto-urbana.svg"
-    ],
-    "featured": false
-  },
-  {
     "id": "elegy-1990-yago",
     "name": "Elegy 1990 do Yago",
     "brand": "Annis",
@@ -139,49 +116,26 @@
     "featured": true
   },
   {
-    "id": "esportivo-classico",
-    "name": "Esportivo clássico",
-    "brand": "A definir",
-    "reference": "Esportivo antigo",
-    "owner": "Compartilhado",
+    "id": "coquete",
+    "name": "Coquete Spiderweb 1964",
+    "brand": "Invetero",
+    "reference": "Chevrolet Corvette C2",
+    "owner": "Jason",
     "category": "Esportivos",
-    "status": "Desejado",
-    "role": "Clássico / coleção",
-    "description": "Uma vaga para um esportivo antigo, com visual clássico e personalidade própria.",
-    "story": "Modelo ainda em aberto.",
+    "status": "Adquirido",
+    "role": "Esportivo Clássico",
+    "description": "Clássico americano de 1964, com visual marcante e pintura exclusiva de teia de aranha. Uma peça retrô que representa a elegância e a personalidade dos esportivos de outra época.",
+    "story": "Encontrado em uma garagem em Key Lento após uma festa. Com sua pintura exclusiva de teia de aranha, o Coquette foi levado para a coleção e ganhou seu espaço entre os clássicos da garagem.",
     "specs": {
-      "Velocidade": "A definir",
-      "Aceleração": "A definir",
-      "Dirigibilidade": "A definir",
-      "Resistência": "A definir"
+      "Velocidade": "6.8",
+      "Aceleração": "6.6",
+      "Dirigibilidade": "4.4",
+      "Resistência": "3.0"
     },
-    "modifications": [],
+    "modifications": ["Pintura teia de aranha"],
     "images": [
-      "assets/vehicles/esportivo-classico.svg"
+      "assets/vehicles/Coquete.jpg"
     ],
-    "featured": false
-  },
-  {
-    "id": "esportivo-turbo",
-    "name": "Esportivo turbo",
-    "brand": "A definir",
-    "reference": "Superesportivo de alto desempenho",
-    "owner": "Compartilhado",
-    "category": "Esportivos",
-    "status": "Desejado",
-    "role": "Carro mais rápido da coleção",
-    "description": "O projeto de performance máxima da garagem: encontrar o carro mais rápido do jogo e prepará-lo para velocidade.",
-    "story": "Modelo ainda em aberto. A escolha será feita após comparar os veículos disponíveis na campanha.",
-    "specs": {
-      "Velocidade": "Prioridade máxima",
-      "Aceleração": "Prioridade alta",
-      "Dirigibilidade": "A definir",
-      "Resistência": "A definir"
-    },
-    "modifications": [],
-    "images": [
-      "assets/vehicles/esportivo-turbo.svg"
-    ],
-    "featured": false
+    "featured": true
   }
 ]
