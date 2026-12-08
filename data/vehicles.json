@@ -1,3 +1,4 @@
+
 [
   {
     "id": "elegy-1990",
@@ -17,9 +18,7 @@
       "Resistência": "3.0"
     },
     "modifications": ["Nitro equipado"],
-    "images": [
-      "assets/vehicles/elegy-1990.jpg"
-    ],
+    "images": ["assets/vehicles/elegy-1990.jpg"],
     "featured": true
   },
   {
@@ -40,56 +39,29 @@
       "Resistência": "3.0"
     },
     "modifications": ["Nitro equipado"],
-    "images": [
-      "assets/vehicles/growler.jpg"
-    ],
+    "images": ["assets/vehicles/growler.jpg"],
     "featured": true
   },
   {
-    "id": "dominator",
-    "name": "Dominator",
+    "id": "caracara",
+    "name": "Caracara 4x4",
     "brand": "Vapid",
-    "reference": "Ford Mustang GT 2005",
+    "reference": "Ford F-150 Raptor",
     "owner": "Jason",
-    "category": "Potente",
+    "category": "Operações",
     "status": "Adquirido",
-    "role": "Potente/Muscle Car",
-    "description": "Muscle car americano preparado para potência e velocidade. Com supercompressor e visual agressivo, é o carro de força da garagem.",
-    "story": "Encontrado no La Cascara Motel, em Port Gellhorn, durante uma operação contra a gangue Kolt & Associates. Roubado pelo Jason e ocupa o lugar de carro potente da garagem.",
+    "role": "Carro de operações",
+    "description": "Uma verdadeira máquina de operações, preparada para enfrentar qualquer situação extrema. Equipada com snorkel para atravessar pântanos e guincho para operações de alto risco, é o tanque de guerra da garagem.",
+    "story": "Adquirida por Jason para operações fora da cidade. Com snorkel e guincho instalados, tornou-se indispensável para explorar terrenos alagados, enfrentar trilhas e realizar roubos de caixas eletrônicos.",
     "specs": {
-      "Velocidade": "6.6",
-      "Aceleração": "7.2",
-      "Dirigibilidade": "5.1",
-      "Resistência": "3.0"
+      "Velocidade": "6.1",
+      "Aceleração": "7.6",
+      "Dirigibilidade": "7.3",
+      "Resistência": "6.2"
     },
-    "modifications": ["Supercompressor"],
-    "images": [
-      "assets/vehicles/dominator.jpg"
-    ],
+    "modifications": ["Nitro equipado", "Snorkel", "Guincho"],
+    "images": ["assets/vehicles/caracara.jpg"],
     "featured": true
-  },
-  {
-    "id": "manchez",
-    "name": "Manchez",
-    "brand": "Maibatsu",
-    "reference": "KTM 500 EXC-F",
-    "owner": "Jason",
-    "category": "Motocicletas",
-    "status": "Adquirido",
-    "role": "Off-road",
-    "description": "Motocicleta dedicada a trilhas, corridas off-road, terrenos difíceis e exploração fora do asfalto.",
-    "story": "Adquirida em Port Gellhorn, multi-campeã das corridas do Clube da Lama.",
-    "specs": {
-      "Velocidade": "5.2",
-      "Aceleração": "7.8",
-      "Dirigibilidade": "7.7",
-      "Resistência": "4.0"
-    },
-    "modifications": ["Nitro equipado"],
-    "images": [
-      "assets/vehicles/manchez.jpg"
-    ],
-    "featured": false
   },
   {
     "id": "elegy-1990-yago",
@@ -97,7 +69,7 @@
     "brand": "Annis",
     "reference": "Nissan Skyline R32",
     "owner": "Jason",
-    "category": "Histórico",
+    "category": "Históricos",
     "status": "Adquirido",
     "role": "Carro histórico",
     "description": "Antigo carro de Yago, personalizado por ele e preservado na garagem exatamente como estava quando ele partiu.",
@@ -109,9 +81,70 @@
       "Resistência": "3.0"
     },
     "modifications": ["Nitro equipado"],
-    "images": [
-      "assets/vehicles/elegy-1990-yago.jpg"
-    ],
+    "images": ["assets/vehicles/elegy-1990-yago.jpg"],
+    "featured": true
+  },
+  {
+    "id": "carbonizzare",
+    "name": "Carbonizzare",
+    "brand": "Grotti",
+    "reference": "Ferrari California",
+    "owner": "Jason",
+    "category": ["Históricos", "Esportivos"],
+    "status": "Adquirido",
+    "role": "Carro esportivo",
+    "description": "Um clássico esportivo italiano que combina elegância, potência e exclusividade. Com seu design sofisticado e espírito de grand tourer, traz um toque de grife à garagem.",
+    "story": "Presente de Valentina para Jason, o Carbonizzare chegou para adicionar um toque de sofisticação italiana à coleção. Um esportivo à altura de quem aprecia potência e estilo.",
+    "specs": {
+      "Velocidade": "6.3",
+      "Aceleração": "7.1",
+      "Dirigibilidade": "6.0",
+      "Resistência": "3.0"
+    },
+    "modifications": [],
+    "images": ["assets/vehicles/carbonizzare.jpg"],
+    "featured": true
+  },
+  {
+    "id": "comet",
+    "name": "Comet S2",
+    "brand": "Pfister",
+    "reference": "Porsche 911",
+    "owner": "Lucia",
+    "category": ["Históricos", "Esportivos"],
+    "status": "Adquirido",
+    "role": "Carro esportivo",
+    "description": "O esportivo mais rápido da garagem, combinando desempenho excepcional, design moderno e a essência dos esportivos alemães. Uma escolha que reafirma a paixão de Lucia pela Pfister.",
+    "story": "Presente de Valentina para Lucia, o Comet S2 chegou à garagem para representar sua paixão por esportivos da Pfister e oferecer ainda mais desempenho às suas viagens por Vice City.",
+    "specs": {
+      "Velocidade": "8.9",
+      "Aceleração": "8.7",
+      "Dirigibilidade": "7.5",
+      "Resistência": "3.0"
+    },
+    "modifications": ["Nitro equipado"],
+    "images": ["assets/vehicles/comet.jpg"],
+    "featured": true
+  },
+  {
+    "id": "dominator",
+    "name": "Dominator",
+    "brand": "Vapid",
+    "reference": "Ford Mustang GT 2005",
+    "owner": "Jason",
+    "category": "Potentes",
+    "status": "Adquirido",
+    "role": "Potente/Muscle Car",
+    "description": "Muscle car americano preparado para potência e velocidade. Com supercompressor e visual agressivo, é o carro de força da garagem.",
+    "story": "Encontrado no La Cascara Motel, em Port Gellhorn, durante uma operação contra a gangue Kolt & Associates. Roubado pelo Jason e ocupa o lugar de carro potente da garagem.",
+    "specs": {
+      "Velocidade": "6.6",
+      "Aceleração": "7.2",
+      "Dirigibilidade": "5.1",
+      "Resistência": "3.0"
+    },
+    "modifications": ["Supercompressor"],
+    "images": ["assets/vehicles/dominator.jpg"],
     "featured": true
   },
   {
@@ -132,9 +165,28 @@
       "Resistência": "3.0"
     },
     "modifications": ["Pintura teia de aranha"],
-    "images": [
-      "assets/vehicles/coquete.jpg"
-    ],
+    "images": ["assets/vehicles/coquete.jpg"],
     "featured": true
+  },
+  {
+    "id": "manchez",
+    "name": "Manchez",
+    "brand": "Maibatsu",
+    "reference": "KTM 500 EXC-F",
+    "owner": "Lucia",
+    "category": "Motocicletas",
+    "status": "Adquirido",
+    "role": "Off-road",
+    "description": "Motocicleta dedicada a trilhas, corridas off-road, terrenos difíceis e exploração fora do asfalto.",
+    "story": "Adquirida em Port Gellhorn, multi-campeã das corridas do Clube da Lama.",
+    "specs": {
+      "Velocidade": "5.2",
+      "Aceleração": "7.8",
+      "Dirigibilidade": "7.7",
+      "Resistência": "4.0"
+    },
+    "modifications": ["Nitro equipado"],
+    "images": ["assets/vehicles/manchez.jpg"],
+    "featured": false
   }
 ]
