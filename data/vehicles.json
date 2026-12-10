@@ -43,6 +43,27 @@
     "featured": true
   },
   {
+    "id": "toros",
+    "name": "Toros",
+    "brand": "Pegassi",
+    "reference": "Lamborghini Urus",
+    "owner": "Lucia",
+    "category": "Operações",
+    "status": "Adquirido",
+    "role": "Carro de operações",
+    "description": "SUV de alto desempenho preparado para operações e roubos. Com visual totalmente preto, oferece espaço, potência e presença para transportar a equipe e garantir fugas rápidas.",
+    "story": "Adquirido por Lucia e preparado especialmente para operações criminosas. Seu visual discreto e desempenho fazem dele o veículo ideal para transportar equipamentos, apoiar golpes e garantir fugas pela cidade.",
+    "specs": {
+      "Velocidade": "7.4",
+      "Aceleração": "8.4",
+      "Dirigibilidade": "4.9",
+      "Resistência": "3.0"
+    },
+    "modifications": ["Nitro equipado"],
+    "images": ["assets/vehicles/toros.jpg"],
+    "featured": true
+  },
+  {
     "id": "caracara",
     "name": "Caracara 4x4",
     "brand": "Vapid",
@@ -61,27 +82,6 @@
     },
     "modifications": ["Nitro equipado", "Snorkel", "Guincho"],
     "images": ["assets/vehicles/caracara.jpg"],
-    "featured": true
-  },
-  {
-    "id": "elegy-1990-yago",
-    "name": "Elegy 1990 do Yago",
-    "brand": "Annis",
-    "reference": "Nissan Skyline R32",
-    "owner": "Jason",
-    "category": "Históricos",
-    "status": "Adquirido",
-    "role": "Carro histórico",
-    "description": "Antigo carro de Yago, personalizado por ele e preservado na garagem exatamente como estava quando ele partiu.",
-    "story": "Foi nesse Elegy que Jason ensinou Yago a dirigir. Personalizado por ele, escolhendo cada detalhe. Após sua morte, o veículo permaneceu exatamente como ele deixou. RIP Yago",
-    "specs": {
-      "Velocidade": "7.4",
-      "Aceleração": "8.4",
-      "Dirigibilidade": "6.7",
-      "Resistência": "3.0"
-    },
-    "modifications": ["Nitro equipado"],
-    "images": ["assets/vehicles/elegy-1990-yago.jpg"],
     "featured": true
   },
   {
@@ -127,6 +127,48 @@
     "featured": true
   },
   {
+    "id": "emerus",
+    "name": "Emerus",
+    "brand": "Progen",
+    "reference": "McLaren Senna",
+    "owner": "Jason",
+    "category": "Esportivos",
+    "status": "Adquirido",
+    "role": "Carro esportivo",
+    "description": "Superesportivo de desempenho extremo, com design agressivo, aerodinâmica de competição e acabamento roxo extravagante. Uma verdadeira máquina de velocidade que não passa despercebida.",
+    "story": "Roubado por Jason de uma gangue, o Emerus chegou à garagem como uma aquisição de alto desempenho e personalidade. Seu visual chamativo e sua velocidade fizeram dele um dos esportivos mais exclusivos da coleção.",
+    "specs": {
+      "Velocidade": "9.1",
+      "Aceleração": "8.9",
+      "Dirigibilidade": "9.1",
+      "Resistência": "3.0"
+    },
+    "modifications": ["Nitro equipado"],
+    "images": ["assets/vehicles/emerus.jpg"],
+    "featured": true
+  },
+  {
+    "id": "tempesta",
+    "name": "Tempesta",
+    "brand": "Pegassi",
+    "reference": "Lamborghini Huracán",
+    "owner": "Lucia",
+    "category": "Esportivos",
+    "status": "Adquirido",
+    "role": "Carro esportivo",
+    "description": "Superesportivo de visual marcante, combinando linhas agressivas, desempenho excepcional e personalidade. Uma máquina de velocidade que se destaca entre os veículos mais exclusivos da garagem.",
+    "story": "Presente de Randy após concluir a sequência de roubos dos veículos solicitados. A Tempesta chegou como recompensa pelo trabalho realizado, tornando-se um dos esportivos mais especiais da coleção.",
+    "specs": {
+      "Velocidade": "8.1",
+      "Aceleração": "8.5",
+      "Dirigibilidade": "6.3",
+      "Resistência": "3.0"
+    },
+    "modifications": ["Nitro equipado"],
+    "images": ["assets/vehicles/tempesta.jpg"],
+    "featured": true
+  },
+  {
     "id": "dominator",
     "name": "Dominator",
     "brand": "Vapid",
@@ -169,6 +211,48 @@
     "featured": true
   },
   {
+    "id": "elegy-1990-yago",
+    "name": "Elegy 1990 do Yago",
+    "brand": "Annis",
+    "reference": "Nissan Skyline R32",
+    "owner": "Jason",
+    "category": "Históricos",
+    "status": "Adquirido",
+    "role": "Carro histórico",
+    "description": "Antigo carro de Yago, personalizado por ele e preservado na garagem exatamente como estava quando ele partiu.",
+    "story": "Foi nesse Elegy que Jason ensinou Yago a dirigir. Personalizado por ele, escolhendo cada detalhe. Após sua morte, o veículo permaneceu exatamente como ele deixou. RIP Yago",
+    "specs": {
+      "Velocidade": "7.4",
+      "Aceleração": "8.4",
+      "Dirigibilidade": "6.7",
+      "Resistência": "3.0"
+    },
+    "modifications": ["Nitro equipado"],
+    "images": ["assets/vehicles/elegy-1990-yago.jpg"],
+    "featured": true
+  },
+  {
+    "id": "sfb1000",
+    "name": "SFB 1000",
+    "brand": "Nagasaki",
+    "reference": "Suzuki GSX-R1000",
+    "owner": "Jason",
+    "category": "Motocicletas",
+    "status": "Adquirido",
+    "role": "Supermoto",
+    "description": "Supermoto de alta performance, projetada para velocidade e agilidade. Com visual esportivo e acabamento exclusivo, representa o lado mais radical das motocicletas da garagem.",
+    "story": "Presente de Dre'Quan para Jason e Lucia, a SFB 1000 chegou à garagem como reconhecimento pela parceria. Com sua configuração esportiva e visual exclusivo, assumiu o posto de motocicleta de alta performance da coleção.",
+    "specs": {
+      "Velocidade": "8.2",
+      "Aceleração": "8.9",
+      "Dirigibilidade": "8.7",
+      "Resistência": "4.0"
+    },
+    "modifications": ["Nitro equipado"],
+    "images": ["assets/vehicles/sfb.jpg"],
+    "featured": true
+  },
+  {
     "id": "manchez",
     "name": "Manchez",
     "brand": "Maibatsu",
@@ -187,6 +271,6 @@
     },
     "modifications": ["Nitro equipado"],
     "images": ["assets/vehicles/manchez.jpg"],
-    "featured": false
+    "featured": true
   }
 ]
